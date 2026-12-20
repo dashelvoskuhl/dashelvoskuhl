@@ -1,6 +1,8 @@
 Building [Nascoron](https://nascoron.com).
 
-- [Detecting and Preventing Agent Exposure](https://github.com/dashelvoskuhl/agent-exposure-case-study): how we test whether our agents can be identified as software, and the guard that fixes it.
-- [Tethr](https://github.com/dashelvoskuhl/tethr): my first tech startup, an app for booking elder care.
+### Case studies
+
+- [Agent exposure case study](https://github.com/dashelvoskuhl/agent-exposure-case-study): how we measure and reduce the chance of our agents being identified as software.
+- [Tethr case study](https://github.com/dashelvoskuhl/tethr): how I built and deployed an app for booking elder care in 13 days.
 
 [dashvoskuhl.com](https://dashvoskuhl.com) · [LinkedIn](https://www.linkedin.com/in/dash-voskuhl-856945412/)
